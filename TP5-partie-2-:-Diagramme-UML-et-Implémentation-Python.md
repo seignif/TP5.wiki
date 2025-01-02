@@ -14,6 +14,9 @@ lapins, des moutons, des lions, ...
 Un animal est composé dʼune tête, dʼun corps, et de membres.
 Chaque animal possède un habitat.
 
+![Untitled diagram-2025-01-02-113933](https://github.com/user-attachments/assets/63f37f52-27c6-4e77-b3a2-67a79b87ec86)
+
+
 le code qui a permit de créer le diagramme UML se trouve [ici](https://github.com/seignif/TP5/blob/main/animalUML.py)
 
 2. **Classe** : 
@@ -22,6 +25,9 @@ Une classe est définie par un professeur et ses élèves (max. 30). Le professe
 élèves ont tous un dossier personnel dans lʼécole reprenant leur état civil et leurs
 coordonnées
 
+![classe](https://github.com/user-attachments/assets/8e9a3436-6d3a-41cf-bde6-d8a8473c3763)
+
+
 le code qui a permit de créer le diagramme UML se trouve [ici](https://github.com/seignif/TP5/blob/main/classeUML.py)
 
 3. **Email** : 
@@ -29,6 +35,9 @@ le code qui a permit de créer le diagramme UML se trouve [ici](https://github.c
 Un email est composé dʼun titre (facultatif), dʼun texte (facultatif), dʼun expéditeur (adresse
 email), dʼune destination (adresse email), et éventuellement, dʼun ou plusieurs fichiers
 joints
+
+![Email](https://github.com/user-attachments/assets/3316985c-4bf6-4125-bfc6-4084c70a8e78)
+
 
 le code qui a permit de créer le diagramme UML se trouve [ici](https://github.com/seignif/TP5/blob/main/EmailUML.py)
 
