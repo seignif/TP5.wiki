@@ -14,14 +14,35 @@ lapins, des moutons, des lions, ...
 Un animal est composé dʼune tête, dʼun corps, et de membres.
 Chaque animal possède un habitat.
 
+le code qui a permit de créer le diagramme UML se trouve [ici](https://github.com/seignif/TP5/blob/main/animalUML.py)
+
 2. **Classe** : 
 
 Une classe est définie par un professeur et ses élèves (max. 30). Le professeur et ses
 élèves ont tous un dossier personnel dans lʼécole reprenant leur état civil et leurs
 coordonnées
 
+le code qui a permit de créer le diagramme UML se trouve [ici](https://github.com/seignif/TP5/blob/main/classeUML.py)
+
 3. **Email** : 
 
 Un email est composé dʼun titre (facultatif), dʼun texte (facultatif), dʼun expéditeur (adresse
 email), dʼune destination (adresse email), et éventuellement, dʼun ou plusieurs fichiers
 joints
+
+le code qui a permit de créer le diagramme UML se trouve [ici](https://github.com/seignif/TP5/blob/main/EmailUML.py)
+
+# Implémentation Python
+1. [animal.py](https://github.com/seignif/TP5/blob/main/animal.py) : Represente la structure des animaux avec leur relations
+
+2. [classe.py](https://github.com/seignif/TP5/blob/main/classe.py) : modéliser une classe avec ses élèves et son professeur et chaque élève et professeur ont un dossiers respectifs.
+
+3. [Email.py](https://github.com/seignif/TP5/blob/main/Email.py) : Représente un email avec ses fichiers joints
+
+# Test
+Chaque fichier contient des tests permettant de valider les relations et comportements implémentés.
+Tests des différents situations :
+
+* Création d'instances pour les classes principales.
+* Validation des relations entre les classes (composition, association, héritage, agrégation).
+* Gestion des cas particuliers, tels que l'ajout ou la suppression d'éléments.
