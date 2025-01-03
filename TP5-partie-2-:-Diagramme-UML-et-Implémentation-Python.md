@@ -55,5 +55,10 @@ Tests des différents situations :
 * Création d'instances pour les classes principales.
 * Validation des relations entre les classes (composition, association, héritage, agrégation).
 * Gestion des cas particuliers, tels que l'ajout ou la suppression d'éléments.
+
+# Vidéo explicative
+
+Vous pouvez retrouver la vidéo explicative [ici](https://github.com/seignif/TP5/blob/main/videotp5.mkv)
+
 # Conclusion
 Ce projet a permis de consolider la maîtrise des concepts de modélisation UML et leur implémentation en Python. Les tests ont validé la cohérence des implémentations avec les diagrammes UML.
